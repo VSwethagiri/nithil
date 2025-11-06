@@ -1,0 +1,205 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+  background: linear-gradient(120deg, #1f1c2c, #928dab);
+  overflow-x: hidden;
+}
+
+/* 🎥 Hero Section */
+header {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+}
+#bg-video {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+.overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: -1;
+}
+.hero-content {
+  max-width: 800px;
+}
+.hero-content h1 {
+  font-size: 3.5em;
+  color: #00ffe0;
+  text-shadow: 0 0 25px #00ffe0;
+  animation: floatText 3s ease-in-out infinite;
+}
+.hero-content p {
+  margin: 15px 0 30px;
+  font-size: 1.3em;
+}
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #00ffe0;
+  color: #000;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+.btn:hover {
+  background: #fff;
+  transform: scale(1.05);
+}
+
+/* 🧠 Sections */
+section {
+  max-width: 1000px;
+  margin: 60px auto;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 40px;
+  border-radius: 25px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+h2 {
+  text-align: center;
+  color: #00ffe0;
+  margin-bottom: 20px;
+}
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+ul li {
+  font-size: 1.1em;
+  margin-bottom: 10px;
+}
+
+/* Policy Cards */
+.policy-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+.policy-card {
+  background: rgba(0, 255, 224, 0.1);
+  border: 1px solid #00ffe0;
+  border-radius: 20px;
+  padding: 20px;
+  width: 280px;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+.policy-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(0,255,224,0.5);
+}
+
+/* Vlog Section */
+.video-wrapper {
+  text-align: center;
+}
+iframe {
+  width: 90%;
+  height: 400px;
+  border-radius: 20px;
+  border: 2px solid rgba(255,255,255,0.2);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease;
+}
+iframe:hover {
+  transform: scale(1.03);
+}
+
+/* Floating AI Bot */
+.ai-bot {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  width: 70px;
+  height: 70px;
+  background: url('https://cdn-icons-png.flaticon.com/512/4712/4712035.png') no-repeat center/60%;
+  background-color: rgba(0, 255, 224, 0.2);
+  border: 2px solid #00ffe0;
+  border-radius: 50%;
+  box-shadow: 0 0 25px #00ffe0, inset 0 0 20px rgba(0,255,224,0.3);
+  cursor: pointer;
+  animation: floatBot 4s ease-in-out infinite;
+  transition: all 0.3s ease;
+  z-index: 100;
+}
+.ai-bot:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 50px #00ffe0, 0 0 80px #00ffe0;
+}
+
+/* Floating animation */
+@keyframes floatBot {
+  0%, 100% {transform: translateY(0);}
+  50% {transform: translateY(-10px);}
+}
+
+/* Bot Popup */
+.bot-popup {
+  position: fixed;
+  bottom: 100px;
+  right: 40px;
+  background: rgba(0,0,0,0.8);
+  border: 1px solid #00ffe0;
+  border-radius: 15px;
+  padding: 15px 20px;
+  color: #00ffe0;
+  font-size: 0.95em;
+  box-shadow: 0 0 25px #00ffe0;
+  max-width: 250px;
+  animation: fadeIn 0.4s ease;
+  z-index: 200;
+}
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(10px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+/* Scroll Animation */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 1s ease;
+}
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Text floating animation */
+@keyframes floatText {
+  0%, 100% {transform: translateY(0);}
+  50% {transform: translateY(-10px);}
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: rgba(255,255,255,0.05);
+  color: #ccc;
+  font-size: 0.9em;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
